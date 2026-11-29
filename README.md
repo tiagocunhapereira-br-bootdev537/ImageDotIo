@@ -42,3 +42,9 @@ BASE_GAP_RATIO := 65   ; Offset-to-radius ratio (65 = 6.5 base gap for seamless 
 ## License
 
 This project is free software licensed under the **GNU General Public License v3.0 (GPL-3.0)**—see the [LICENSE](LICENSE) file for details. Anyone is free to use, modify, and share it, provided any derivative works remain open-source under the same license.
+
+
+## Bloopers
+
+Using barrels instead of layers:
+<img width="192" height="157" alt="image" src="https://github.com/user-attachments/assets/3917b38d-b837-47dc-8d1b-3833b1583075" />
